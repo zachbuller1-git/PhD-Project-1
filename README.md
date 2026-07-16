@@ -1,6 +1,6 @@
 # PhD Project 1
 
-A new research project for cytoneme simulation.
+A new research project for cytoneme simulation. PRELIMINARY. 
 
 ## Files
 
